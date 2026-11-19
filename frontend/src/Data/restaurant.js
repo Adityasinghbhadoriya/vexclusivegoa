@@ -44,6 +44,27 @@ import fisherman2 from "../assets/Fisherman2.webp";
 import fisherman3 from "../assets/Fisherman3.webp";
 import fisherman4 from "../assets/Fisherman4.webp";
 import fisherman5 from "../assets/Fisherman5.webp";
+import ruby1 from "../assets/Ruby1.webp";
+import ruby2 from "../assets/Ruby2.webp";
+import ruby3 from "../assets/Ruby3.webp";
+import ruby4 from "../assets/Ruby4.webp";
+import ruby5 from "../assets/Ruby5.webp";
+import ninetySeven1 from "../assets/Ninety7-1.webp";
+import ninetySeven2 from "../assets/Ninety7-2.webp";
+import ninetySeven3 from "../assets/Ninety7-3.webp";
+import ninetySeven4 from "../assets/Ninety7-4.webp";
+import ninetySeven5 from "../assets/Ninety7-5.webp";
+import petisco1 from "../assets/Petisco1.webp";
+import petisco2 from "../assets/Petisco2.webp";
+import petisco3 from "../assets/Petisco3.webp";
+import petisco4 from "../assets/Petisco4.webp";
+import petisco5 from "../assets/Petisco5.webp";
+import petisco6 from "../assets/Petisco6.webp";
+import showtide1 from "../assets/Showtide1.webp";
+import showtide2 from "../assets/Showtide2.webp";
+import showtide3 from "../assets/Showtide3.webp";
+import showtide4 from "../assets/Showtide4.webp";
+import showtide5 from "../assets/Showtide5.webp";
 
 export const restaurants = [
   {
@@ -609,5 +630,118 @@ export const restaurants = [
     ],
     goodToKnow:
       "Beyond seafood, the menu also includes Indian, Continental and vegetarian options — great for mixed groups."
+  },
+
+  {
+    id: 17,
+    name: "Ruby’s Coffee",
+    cuisine: "Specialty Coffee • Café • Breakfast",
+    location: "Vagator, Goa",
+    hours: "Daily, 7:30 AM - 7:00 PM",
+    phone: "07999744616",
+    googleLink: "https://share.google/DwnpgNjkcSSghfCrH",
+    instagram: "https://www.instagram.com/rubyscoffee_goa/",
+    offer: "",
+    image: ruby1,
+    gallery: [ruby1, ruby2, ruby3, ruby4, ruby5],
+    description:
+      "Ruby’s Coffee in Vagator is a specialty organic coffee shop and all-day café. It offers high-quality Indian coffee in a sustainable, environmentally conscious way, supporting better-quality coffee and better returns for coffee growers.",
+    tags: ["Specialty Coffee", "Organic", "Sustainable", "Breakfast", "Fresh Bakes"],
+    bestTime: "Open daily from 7:30 AM to 7:00 PM, making it an easy stop for breakfast, coffee or an afternoon break.",
+    mustTry: [
+      "Pour-overs",
+      "Espressos",
+      "Signature coffee concoctions",
+      "Fresh bakes",
+      "Seasonal items such as golden French toast and house-made jams"
+    ],
+    goodToKnow:
+      "A thoughtful café for coffee lovers who want to enjoy quality Indian coffee while supporting a more sustainable coffee value chain."
+  },
+
+  {
+    id: 18,
+    name: "NINETY 7",
+    cuisine: "Café • Brunch • Contemporary",
+    location: "Parra, Goa",
+    hours: "9:00 AM - 9:00 PM, Monday-Tuesday and Thursday-Sunday",
+    phone: "09860326010",
+    googleLink: "https://share.google/mazrSVI6fS8Meo1m6",
+    instagram: "https://www.instagram.com/ninety7.in/",
+    offer: "",
+    image: ninetySeven1,
+    gallery: [ninetySeven1, ninetySeven2, ninetySeven3, ninetySeven4, ninetySeven5],
+    description:
+      "NINETY 7 in Parra pairs vintage record-store nostalgia with a cozy, eclectic 1970s-inspired living-room setting. Its vinyl lounge features curated albums in partnership with the Indian Record Company.",
+    tags: ["Vinyl Lounge", "Matcha", "Coffee", "Breakfast", "Brunch"],
+    bestTime: "Open 9:00 AM to 9:00 PM Monday-Tuesday and Thursday-Sunday. Closed Wednesday.",
+    mustTry: [
+      "Ceremonial-grade matcha, including NYC Iced Matcha with raspberry compote and liquid cheesecake",
+      "Vietnamese cold brew",
+      "Zero-proof barrel-aged drinks such as Dirty Baileys and rum-barreled coffee",
+      "Buttermilk fried chicken burgers",
+      "Korean cheese buns",
+      "Hand-rolled pastas and risotto",
+      "Tiramisu French toast"
+    ],
+    goodToKnow:
+      "A relaxed all-day café for a slow breakfast or brunch, with a record collection and nostalgic lounge atmosphere."
+  },
+
+  {
+    id: 19,
+    name: "Petisco – Bar & Restaurant",
+    cuisine: "Gastro-Bar • International",
+    location: "Panjim, Goa",
+    phone: "08010521438",
+    googleLink: "https://www.google.com/search?client=ms-android-samsung-rvo1&hs=m4wq&sca_esv=bc1747d7006aa866&hl=en-IN&cs=1&sxsrf=AKL5yDhFJGin0chSj9PIoLt4XwRvubagLA%3A1793974026242&kgmid=%2Fg%2F11hf8d71n9&q=Petisco-%20Kitchen%20%26%20Bar&shem=epsd1%2Cltae%2Crimspwouoe&shndl=30&source=sh%2Fx%2Floc%2Fact%2Fm1%2F4&kgs=b73bd18cf197b335",
+    instagram: "https://www.instagram.com/petiscogoa/",
+    offer: "",
+    image: petisco1,
+    gallery: [petisco1, petisco2, petisco3, petisco4, petisco5, petisco6],
+    description:
+      "Petisco is a trendy three-storey gastro-bar in Panjim, known for creative small plates, international flavours and a contemporary dining experience. Cozy interiors, warm lighting and a stylish ambience make it a lovely place for a leisurely lunch with friends or family.",
+    tags: ["Lunch", "Small Plates", "International", "Cocktails", "Contemporary Dining"],
+    bestTime:
+      "Perfect for a relaxed afternoon lunch, especially if you enjoy good food, interesting flavours and a beautiful dining atmosphere.",
+    mustTry: [
+      "Petisco Fried Chicken",
+      "Chicken & Cheddar Croquettes",
+      "Prawns a la Plancha",
+      "Lamb Pappardelle Pasta",
+      "Speciality fish dishes",
+      "Coffee Crème Brûlée",
+      "Blueberry Cheesecake",
+      "Signature cocktails and refreshing beverages"
+    ],
+    goodToKnow:
+      "A stylish three-storey setting suited to an unhurried lunch with friends or family."
+  },
+
+  {
+    id: 20,
+    name: "SlowTide",
+    cuisine: "Coastal • Regional • Beachfront",
+    location: "Anjuna, Goa",
+    phone: "080552 55266",
+    googleLink: "https://share.google/nJV0RuFBQwUoCBDj9",
+    instagram: "https://www.instagram.com/slowtidegoa/",
+    offer: "",
+    image: showtide1,
+    gallery: [showtide1, showtide2, showtide3, showtide4, showtide5],
+    description:
+      "SlowTide Anjuna is a stylish beachfront restaurant bringing together coastal flavours, distinctive architecture and views of Anjuna Beach. Natural laterite and bamboo create a relaxed, open-air setting for a slow afternoon by the sea, with live music and community gatherings.",
+    tags: ["Beachfront", "Coastal Cuisine", "Sea Views", "Live Music", "Community"],
+    bestTime:
+      "Ideal for a relaxed seaside lunch when you want good food, ocean views and a laid-back beach atmosphere.",
+    mustTry: [
+      "Grilled Jaffna Prawns",
+      "Traditional Fish Thalis",
+      "Kodava-style dishes",
+      "Military Mutton Thali",
+      "Signature cocktails inspired by Anjuna’s history"
+    ],
+    goodToKnow:
+      "A beachfront dining experience with a cultural touch, live music and community gatherings."
   }
 ]
