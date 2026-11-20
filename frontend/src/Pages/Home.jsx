@@ -25,6 +25,7 @@ import parraRoadGoa from "../assets/Parra-Road-Goa.jpg.webp"
 import hilltopMarketImage from "../assets/Hiltopmarket.jpg"
 import chaporaLaneImage from "../assets/chaporaLane.jpeg"
 import morjimImage from "../assets/morjimImage.jpg"
+import tambdiSurlaTempleImage from "../assets/Temple1.webp"
 import daLunaLogo from "../assets/DaLuna1.avif"
 import elephantBeachLogo from "../assets/Elephant-beach.webp"
 import piccoloLogo from "../assets/piccolo.webp"
@@ -591,6 +592,15 @@ const liveExplorePlaces = [
     description: "Dense forests and lush trails for a nature-led escape.",
     path: "/bhagwan-mahavir-wildlife",
   },
+  {
+    id: "tambdi-surla-temple",
+    name: "Kadamba Shri Mahadeva Temple",
+    category: "nature",
+    coords: [15.4015, 74.2473],
+    address: "Tambdi Surla, Goa",
+    description: "A 12th-century basalt stone temple surrounded by the forests of the Western Ghats.",
+    path: "/kadamba-shri-mahadeva-temple",
+  },
 ]
 
 const trending = [
@@ -649,6 +659,14 @@ const trending = [
     img: wildlifeImage,
     path: "/bhagwan-mahavir-wildlife",
     location: "Mollem, Goa",
+  },
+  {
+    name: "Kadamba Shri Mahadeva Temple",
+    desc: "12th-century stone temple set among the forests of Tambdi Surla",
+    tag: "Heritage",
+    img: tambdiSurlaTempleImage,
+    path: "/kadamba-shri-mahadeva-temple",
+    location: "Tambdi Surla, Goa",
   },
   {
     name: "Cabo de Rama Beach",

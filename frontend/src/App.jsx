@@ -16,6 +16,7 @@ const HilltopMarket = lazy(() => import("./Pages/HilltopMarket"))
 const ChaporaLane = lazy(() => import("./Pages/ChaporaLane"))
 const MandremBeach = lazy(() => import("./Pages/MandremBeach"))
 const Morjim = lazy(() => import("./Pages/Morjim"))
+const KadambaShriMahadevaTemple = lazy(() => import("./Pages/KadambaShriMahadevaTemple"))
 const BasilicaBomJesus = lazy(() => import("./Pages/BasilicaBomJesus"))
 const BhagwanMahavirWildlife = lazy(() => import("./Pages/BhagwanMahavirWildlife"))
 const CaboDeRamaBeach = lazy(() => import("./Pages/CaboDeRamaBeach"))
@@ -56,6 +57,7 @@ function App() {
           <Route path="/chapora-lane" element={<ChaporaLane />} />
           <Route path="/mandrem-beach" element={<MandremBeach />} />
           <Route path="/morjim" element={<Morjim />} />
+          <Route path="/kadamba-shri-mahadeva-temple" element={<KadambaShriMahadevaTemple />} />
           <Route path="/basilica-bom-jesus" element={<BasilicaBomJesus />} />
           <Route path="/bhagwan-mahavir-wildlife" element={<BhagwanMahavirWildlife />} />
           <Route path="/cabo-de-rama-beach" element={<CaboDeRamaBeach />} />

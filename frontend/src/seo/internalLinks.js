@@ -27,6 +27,10 @@ export const RELATED_DESTINATIONS = {
   "/bhagwan-mahavir-wildlife": [
     { to: "/cola-beach-kayaking", label: "Cola Beach Kayaking" },
     { to: "/cabo-de-rama-beach", label: "Cabo de Rama Beach" },
+    { to: "/kadamba-shri-mahadeva-temple", label: "Kadamba Shri Mahadeva Temple" },
+  ],
+  "/kadamba-shri-mahadeva-temple": [
+    { to: "/bhagwan-mahavir-wildlife", label: "Bhagwan Mahavir Wildlife Sanctuary" },
   ],
   "/cabo-de-rama-beach": [
     { to: "/cola-beach-kayaking", label: "Cola Beach Kayaking" },

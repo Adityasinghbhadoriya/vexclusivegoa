@@ -41,6 +41,7 @@ export const restaurantMealCategoryMap = {
   9: ["breakfast"], // Coco Moga Bakehouse
   17: ["breakfast"], // Ruby’s Coffee
   18: ["breakfast", "brunch"], // NINETY 7
+  21: ["breakfast", "brunch"], // Artjuna Café
 
   // Brunch
   8: ["brunch"], // Nova Sandwich Shop
@@ -48,6 +49,7 @@ export const restaurantMealCategoryMap = {
   3: ["brunch"], // Elephant Beach Cafe & Bar
   2: ["brunch"], // Piccola Roma Pizza
   20: ["brunch", "lunch"], // SlowTide
+  22: ["brunch"], // Baba Au Rhum
 
   // Lunch
   1: ["lunch"], // Da Luna Restaurant
@@ -57,6 +59,7 @@ export const restaurantMealCategoryMap = {
   15: ["lunch"], // Anand Sea Food Bar & Restaurant
   16: ["lunch"], // The Fisherman's Wharf
   19: ["lunch"], // Petisco – Bar & Restaurant
+  23: ["lunch"], // Nook
 };
 
 export const getMealCategoryById = (categoryId) =>

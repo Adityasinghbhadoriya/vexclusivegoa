@@ -44,6 +44,18 @@ import fisherman2 from "../assets/Fisherman2.webp";
 import fisherman3 from "../assets/Fisherman3.webp";
 import fisherman4 from "../assets/Fisherman4.webp";
 import fisherman5 from "../assets/Fisherman5.webp";
+import artjuna1 from "../assets/Artjuna1.webp";
+import artjuna2 from "../assets/Artjuna2.webp";
+import artjuna3 from "../assets/Artjuna3.webp";
+import artjuna4 from "../assets/Artjuna4.webp";
+import artjuna5 from "../assets/Artjuna5.webp";
+import baba1 from "../assets/Baba1.webp";
+import baba2 from "../assets/Baba2.webp";
+import baba3 from "../assets/Baba3.webp";
+import nook1 from "../assets/Nook1.webp";
+import nook2 from "../assets/Nook2.webp";
+import nook3 from "../assets/Nook3.webp";
+import nook4 from "../assets/Nook4.webp";
 import ruby1 from "../assets/Ruby1.webp";
 import ruby2 from "../assets/Ruby2.webp";
 import ruby3 from "../assets/Ruby3.webp";
@@ -743,5 +755,81 @@ export const restaurants = [
     ],
     goodToKnow:
       "A beachfront dining experience with a cultural touch, live music and community gatherings."
+  },
+
+  {
+    id: 21,
+    name: "Artjuna Café",
+    cuisine: "Mediterranean • International • Café",
+    location: "Anjuna, Goa",
+    phone: "07722080190",
+    googleLink: "https://share.google/17BvIOlxEJPrq3xA0",
+    instagram: "https://www.instagram.com/artjunagoa/",
+    offer: "",
+    image: artjuna1,
+    gallery: [artjuna1, artjuna2, artjuna3, artjuna4, artjuna5],
+    description:
+      "Artjuna is more than a café—it is a place to spend time. Alongside fresh Mediterranean and international food, visitors can play pool, browse a cosy little library and enjoy an artsy garden setting. Its weekend stalls add unique finds and a lively market-like atmosphere.",
+    tags: ["Breakfast", "Brunch", "Mediterranean", "Garden Café", "Shopping"],
+    bestTime:
+      "October to March is ideal for enjoying the outdoor garden. Visit in the morning for a quieter experience, or on weekends for stalls and a lively atmosphere.",
+    mustTry: [
+      "Mediterranean-inspired food",
+      "Hummus",
+      "Falafel",
+      "Shakshuka"
+    ],
+    goodToKnow:
+      "Perfect for brunch, games, books, shopping and a relaxed afternoon with friends in an easy-going garden setting."
+  },
+
+  {
+    id: 22,
+    name: "Baba Au Rhum",
+    cuisine: "European • Café • Pizza",
+    location: "Anjuna, Goa",
+    phone: "09822866366",
+    googleLink: "https://share.google/aE3eh06Sa4i78y4MX",
+    instagram: "https://www.instagram.com/babaaurhumcafe.goa/",
+    offer: "",
+    image: baba1,
+    gallery: [baba1, baba2, baba3],
+    description:
+      "Hidden under the shade of trees, Baba Au Rhum is a laid-back Anjuna favourite with a rustic outdoor setting. It is a relaxed place to slow down, enjoy European-inspired dishes and soak in the atmosphere.",
+    tags: ["Brunch", "Lunch", "Pizza", "Outdoor Dining", "Casual Café"],
+    bestTime:
+      "October to March is ideal, especially late morning or early afternoon when the shaded outdoor setting feels most relaxed.",
+    mustTry: [
+      "Thin-crust pizzas",
+      "Freshly made burgers",
+      "European-inspired dishes"
+    ],
+    goodToKnow:
+      "Great for casual brunch, lunch and relaxed outdoor dining with friends while exploring Anjuna."
+  },
+
+  {
+    id: 23,
+    name: "Nook",
+    cuisine: "Café • Small Plates • Brunch",
+    location: "Guirim, Goa",
+    phone: "09908458822",
+    googleLink: "https://share.google/MPJe9Yl5MmT5bRz8J",
+    instagram: "https://www.instagram.com/nook_goa/",
+    offer: "",
+    image: nook1,
+    gallery: [nook1, nook2, nook3, nook4],
+    description:
+      "Tucked away in Guirim, Nook is a cosy and intimate café with warm interiors, a relaxed atmosphere and thoughtfully plated food. It suits slow mornings, easy brunches and quiet, unhurried evenings.",
+    tags: ["Lunch", "Brunch", "Small Plates", "Date Nights", "Quiet Café"],
+    bestTime:
+      "October to March is ideal, especially late afternoon to evening for a calm and cosy experience.",
+    mustTry: [
+      "Small plates",
+      "Fresh bites",
+      "House-style drinks"
+    ],
+    goodToKnow:
+      "Perfect for brunch, date nights, catch-ups and relaxed evenings when good food and conversation are the priority."
   }
 ]
