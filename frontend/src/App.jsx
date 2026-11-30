@@ -25,6 +25,7 @@ const FortAguada = lazy(() => import("./Pages/FortAguada"))
 const MuseumOfGoa = lazy(() => import("./Pages/MuseumOfGoa"))
 const ReisMagosFort = lazy(() => import("./Pages/ReisMagosFort"))
 const ChaporaFort = lazy(() => import("./Pages/ChaporaFort"))
+const Events = lazy(() => import("./Pages/Events"))
 const NotFound = lazy(() => import("./Pages/NotFound"))
 
 function RouteFallback() {
@@ -48,6 +49,7 @@ function App() {
           <Route path="/restaurants/browse" element={<Restaurant />} />
           <Route path="/clubs" element={<NightlifeCategories />} />
           <Route path="/clubs/browse" element={<Clubs />} />
+          <Route path="/events" element={<Events />} />
           <Route path="/spa/:id" element={<SpaDetails />} />
           <Route path="/restaurant/:id" element={<RestaurantDetails />} />
           <Route path="/club/:id" element={<ClubsDetails />} />

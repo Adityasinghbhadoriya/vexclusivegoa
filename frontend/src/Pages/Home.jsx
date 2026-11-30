@@ -948,7 +948,7 @@ const Home = () => {
           padding: "140px 22px 16px",
           textAlign: "center",
         }}>
-          <div className="vex-fade-up" style={{ animationDelay: ".1s" }}>
+          <div>
             <span className="vex-badge" style={{
               background: "rgba(255,255,255,.16)",
               color: "#ffffff",
@@ -960,29 +960,26 @@ const Home = () => {
             </span>
           </div>
 
-          <h1 className="vex-font-display vex-fade-up" style={{
+          <h1 className="vex-font-display" style={{
             marginTop: 22, fontSize: "clamp(2.4rem, 8vw, 4.4rem)",
             lineHeight: 1.05, fontWeight: 700,
-            animationDelay: ".25s",
             color: "#ffffff",
           }}>
             <span className="vex-hero-title-white">Experience Goa</span>
           </h1>
 
-          <h2 className="vex-font-serif vex-fade-up" style={{
+          <h2 className="vex-font-serif" style={{
             marginTop: 6, fontSize: "clamp(1.4rem, 5vw, 2.2rem)",
             fontWeight: 500, color: "#ffffff", fontStyle: "italic",
               textShadow: "0 2px 16px rgba(35,12,5,.45)",
-            animationDelay: ".4s",
           }}>
             Like Never Before
           </h2>
 
-          <p className="vex-fade-up" style={{
+          <p style={{
             marginTop: 22, fontSize: 15.5, lineHeight: 1.7,
             color: "rgba(255,255,255,.92)", maxWidth: 520, margin: "22px auto 0",
             textShadow: "0 1px 12px rgba(35,12,5,.4)",
-            animationDelay: ".55s",
           }}>
             Your ultimate guide to the best restaurants, nightlife, beaches & curated experiences across Goa.
           </p>
@@ -990,12 +987,11 @@ const Home = () => {
           <button
             type="button"
             onClick={scrollToFeatured}
-            className="vex-cta vex-fade-up"
+            className="vex-cta"
             style={{
               marginTop: 32, padding: "14px 30px",
               borderRadius: 999, fontSize: 14, fontWeight: 700,
               letterSpacing: ".05em", textTransform: "uppercase",
-              animationDelay: ".7s",
               display: "inline-flex", alignItems: "center", gap: 10,
             }}
           >
@@ -1012,7 +1008,7 @@ const Home = () => {
           maxWidth: 460, margin: "0 auto",
           padding: "0 16px 110px",
         }}>
-          <div className="vex-fade-up" style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 14, animationDelay: ".85s" }}>
+          <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
             {/* Top row - Restaurants and Nightlife */}
             <div style={{ display: "flex", gap: 14, justifyContent: "center", width: "100%" }}>
               {/* Restaurants */}
@@ -1030,8 +1026,8 @@ const Home = () => {
                     display: "flex", alignItems: "center", justifyContent: "center",
                     fontSize: 17, marginBottom: 4,
                   }}>🍽</div>
-                  <div className="vex-font-display" style={{ fontSize: 14, fontWeight: 700, textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Top Restaurants</div>
-                  <div style={{ fontSize: 10, color: "#fff", textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Curated dining experience</div>
+                  <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 17, fontWeight: 700, lineHeight: 1.25, letterSpacing: "0", textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Top Restaurants</div>
+                  <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 13, fontWeight: 500, lineHeight: 1.4, color: "#fff", textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Curated dining experience</div>
                 </div>
               </Link>
 
@@ -1050,14 +1046,33 @@ const Home = () => {
                     display: "flex", alignItems: "center", justifyContent: "center",
                     fontSize: 17, marginBottom: 4,
                   }}>🍸</div>
-                  <div className="vex-font-display" style={{ fontSize: 14, fontWeight: 700, textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Nightlife & Clubs</div>
-                  <div style={{ fontSize: 10, color: "#fff", textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Best parties & beach clubs</div>
+                  <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 17, fontWeight: 700, lineHeight: 1.25, letterSpacing: "0", textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Nightlife & Clubs</div>
+                  <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 13, fontWeight: 500, lineHeight: 1.4, color: "#fff", textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Best parties & beach clubs</div>
                 </div>
               </Link>
             </div>
 
-            {/* Bottom row - Spa & Wellness centered */}
-              <div style={{ display: "flex", justifyContent: "center", width: "100%" }}>
+            {/* Bottom row - Spa & Wellness and Events */}
+              <div style={{ display: "flex", gap: 14, justifyContent: "center", width: "100%" }}>
+              {/* Events */}
+              <Link
+                to="/events"
+                className="vex-glass-dark vex-tilt"
+                style={{ textDecoration: "none", color: "#fff", background: "rgba(180, 83, 9, .92)", borderRadius: 15, padding: 12, display: "block", width: "calc((100% - 14px) / 2)", maxWidth: 160 }}
+              >
+                <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
+                  <div style={{
+                    width: 32, height: 32, borderRadius: 9,
+                    background: "rgba(253, 224, 71, .3)",
+                    border: "1px solid rgba(254, 249, 195, .84)",
+                    display: "flex", alignItems: "center", justifyContent: "center",
+                    fontSize: 17, marginBottom: 4,
+                  }}>🎶</div>
+                  <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 17, fontWeight: 700, lineHeight: 1.25, letterSpacing: "0", textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Events Today</div>
+                  <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 13, fontWeight: 500, lineHeight: 1.4, color: "#fff", textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>What's on across Goa</div>
+                </div>
+              </Link>
+
               {/* Spa & Wellness */}
               <Link
                 to="/spa/1"
@@ -1073,8 +1088,8 @@ const Home = () => {
                     display: "flex", alignItems: "center", justifyContent: "center",
                     fontSize: 17, marginBottom: 4,
                   }}>🧖</div>
-                  <div className="vex-font-display" style={{ fontSize: 14, fontWeight: 700, textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Spa & Wellness</div>
-                  <div style={{ fontSize: 10, color: "#fff", textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Relaxation and rejuvenation</div>
+                  <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 17, fontWeight: 700, lineHeight: 1.25, letterSpacing: "0", textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Spa & Wellness</div>
+                  <div style={{ fontFamily: "'DM Sans', sans-serif", fontSize: 13, fontWeight: 500, lineHeight: 1.4, color: "#fff", textShadow: "0 1px 3px rgba(0,0,0,.45)" }}>Relaxation and rejuvenation</div>
                 </div>
               </Link>
             </div>

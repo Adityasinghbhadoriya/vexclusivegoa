@@ -544,6 +544,9 @@ const Restaurant = () => {
               <p className="mt-2 text-sm leading-relaxed text-amber-950">
                 Show this offer pass to the Da Luna team when ordering and keep it available until billing.
               </p>
+              <p className="mt-2 text-sm leading-relaxed font-semibold text-amber-950">
+                Take a screenshot of this pass and show it to the restaurant.
+              </p>
             </div>
 
             <div className="mt-5 grid grid-cols-2 gap-3">
