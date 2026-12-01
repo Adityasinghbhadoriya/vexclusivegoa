@@ -5,7 +5,6 @@ import L from "leaflet"
 import { restaurants } from "../Data/restaurant"
 import {
   FaPhoneAlt,
-  FaEnvelope,
   FaMapMarkerAlt,
   FaInstagram,
   FaBeer,
@@ -1830,8 +1829,6 @@ const Home = () => {
             alignItems: "center",
           }}>
             {[
-              { icon: <FaPhoneAlt />, text: "+91 91583 06507", href: "tel:+919158306507" },
-              { icon: <FaEnvelope />, text: "vkyrental@gmail.com", href: "mailto:vkyrental@gmail.com" },
               { icon: <FaMapMarkerAlt />, text: "Panaji, Goa", href: "https://www.google.com/maps/search/?api=1&query=Panaji+Goa" },
             ].map((item, i) => (
               <a
