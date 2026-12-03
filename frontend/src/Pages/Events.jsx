@@ -12,18 +12,49 @@ const DATE_FILTERS = [
 ]
 
 // Weekly events repeat, so filters match on weekday.
+// One-off events match on their calendar date.
 // "This Weekend" counts Friday, Saturday and Sunday (Friday nights are part of the weekend in Goa).
 const WEEKEND_DAYS = [5, 6, 0]
 
+const sameDay = (a, b) => a.getTime() === b.getTime()
+
 const matchesDateFilter = (event, filterId) => {
-  if (filterId === "today") return event.weekday === addDays(0).getDay()
-  if (filterId === "tomorrow") return event.weekday === addDays(1).getDay()
-  if (filterId === "weekend") return WEEKEND_DAYS.includes(event.weekday)
+  if (filterId === "today") {
+    return event.isOneOff
+      ? sameDay(event.nextDate, addDays(0))
+      : event.weekday === addDays(0).getDay()
+  }
+  if (filterId === "tomorrow") {
+    return event.isOneOff
+      ? sameDay(event.nextDate, addDays(1))
+      : event.weekday === addDays(1).getDay()
+  }
+  if (filterId === "weekend") {
+    if (event.isOneOff) {
+      // Fri–Sun window for the current or next weekend (handles mid-weekend correctly).
+      const day = addDays(0).getDay()
+      const daysToFriday =
+        day === 5 ? 0 : day === 6 ? -1 : day === 0 ? -2 : (5 - day + 7) % 7
+      const weekendStart = addDays(daysToFriday)
+      const weekendEnd = addDays(daysToFriday + 2)
+      return (
+        WEEKEND_DAYS.includes(event.weekday) &&
+        event.nextDate.getTime() >= weekendStart.getTime() &&
+        event.nextDate.getTime() <= weekendEnd.getTime()
+      )
+    }
+    return WEEKEND_DAYS.includes(event.weekday)
+  }
   return true
 }
 
 const formatDate = (date) =>
   date.toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short" })
+
+const formatEventSchedule = (event) =>
+  event.isOneOff
+    ? formatDate(event.nextDate)
+    : `Every ${WEEKDAY_NAMES[event.weekday]} · Next ${formatDate(event.nextDate)}`
 
 const Events = () => {
   const navigate = useNavigate()
@@ -174,7 +205,7 @@ const Events = () => {
                     {type ? `${type.emoji} ${type.label}` : "Event"}
                   </span>
                   <span className="absolute bottom-3 left-3 rounded-full bg-stone-900/80 px-3 py-1 text-xs font-semibold text-white">
-                    Every {WEEKDAY_NAMES[event.weekday]} · Next {formatDate(event.nextDate)}
+                    {formatEventSchedule(event)}
                   </span>
                 </div>
 
@@ -198,7 +229,10 @@ const Events = () => {
                     <div className="flex items-center gap-2.5">
                       <FaTicketAlt className="shrink-0 text-rose-600" aria-hidden="true" />
                       <dt className="sr-only">Price</dt>
-                      <dd>{event.price}</dd>
+                      <dd>
+                        {event.price}
+                        {event.booking ? ` · ${event.booking}` : ""}
+                      </dd>
                     </div>
                   </dl>
 
